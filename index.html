@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rebelde Live</title>
+  <style>
+    /* ====== Estilos generales ====== */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: url('https://images.unsplash.com/photo-1604079628040-94301bb22d3a?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80') no-repeat center center fixed; 
+        background-size: cover;
+        color: #FFFFFF; /* Blanco */
+        text-align: center;
+        margin: 0;
+        padding: 20px;
+    }
+
+    /* Fondo oscuro encima de la imagen */
+    body::before {
+        content: "";
+        position: fixed;
+        top: 0; left: 0;
+        width: 100%; height: 100%;
+        background: rgba(0,0,0,0.7); /* oscurece para resaltar texto */
+        z-index: -1;
+    }
+
+    /* ====== Título ====== */
+    h1 {
+        font-size: 2.5rem;
+        color: #69C9D0; /* Serpiente marina */
+        margin-bottom: 20px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+    }
+
+    /* ====== Botones ====== */
+    a {
+        display: block;
+        padding: 12px 25px;
+        margin: 15px auto;
+        background: linear-gradient(90deg, #69C9D0, #EE1D52);
+        color: #FFFFFF;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        font-size: 1rem;
+        font-weight: bold;
+        text-decoration: none;
+        width: 250px;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    a:hover {
+        transform: scale(1.05);
+        box-shadow: 0px 4px 12px rgba(238, 29, 82, 0.6);
+    }
+
+    /* ====== Pie de página ====== */
+    footer {
+        margin-top: 40px;
+        font-size: 0.9rem;
+        color: #aaa;
+    }
+  </style>
+</head>
+<body>
+  <h1>Rebelde Live</h1>
+
+  <a href="http://bit.ly/4p9GX6h" target="_blank">Consulta de Bono</a>
+  <a href="https://bit.ly/45Ts7Jt" target="_blank">Crear Batalla o Tomar Batalla</a>
+  <a href="https://bit.ly/46cZ4PQ" target="_blank">Premio Semanales</a>
+
+  <footer>
+    © 2025 Rebelde Live. Todos los derechos reservados.
+  </footer>
+</body>
+</html>
